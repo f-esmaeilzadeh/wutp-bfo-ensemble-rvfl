@@ -1,0 +1,3019 @@
+{
+  "Diabetic__MOGAHHO+TPOPT__seed42": {
+    "Test_ACC": 0.6883,
+    "Test_BA": 0.6365,
+    "Test_MCC": 0.288,
+    "Test_BM": 0.273,
+    "Test_MK": 0.305,
+    "Train_ACC": 0.7654,
+    "Train_BA": 0.7129,
+    "Train_MCC": 0.461,
+    "Train_BM": 0.426,
+    "Train_MK": 0.499,
+    "Gap_BA": 0.0764,
+    "Gap_MCC": 0.173,
+    "RT": 5.15,
+    "FS_Time": 0.04,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.12,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "LinearDiscriminantAnalysis"
+    },
+    "Features": [
+      "Pregnancies",
+      "Glucose",
+      "BloodPressure",
+      "SkinThickness",
+      "Insulin"
+    ],
+    "Top3": [
+      "Glucose",
+      "Pregnancies",
+      "Insulin"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "Glucose",
+        "Score": 0.9225
+      },
+      {
+        "Feature": "Pregnancies",
+        "Score": 0.4123
+      },
+      {
+        "Feature": "Insulin",
+        "Score": 0.1602
+      },
+      {
+        "Feature": "BloodPressure",
+        "Score": 0.1048
+      },
+      {
+        "Feature": "SkinThickness",
+        "Score": 0.0541
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_classes": 2,
+    "n_features_selected": 5,
+    "n_features_total": 8,
+    "n_train": 537,
+    "n_val": 77,
+    "n_test": 154,
+    "ACC": 0.6883,
+    "BA": 0.6365,
+    "MCC": 0.288,
+    "BM": 0.273,
+    "MK": 0.305
+  },
+  "ILPD__MOGAHHO+TPOPT__seed42": {
+    "Test_ACC": 0.7155,
+    "Test_BA": 0.5,
+    "Test_MCC": 0.0,
+    "Test_BM": 0.0,
+    "Test_MK": -0.284,
+    "Train_ACC": 0.716,
+    "Train_BA": 0.5,
+    "Train_MCC": 0.0,
+    "Train_BM": 0.0,
+    "Train_MK": -0.284,
+    "Gap_BA": 0.0,
+    "Gap_MCC": 0.0,
+    "RT": 5.25,
+    "FS_Time": 0.03,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.22,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "MLPClassifier"
+    },
+    "Features": [
+      "Age",
+      "TB",
+      "DB",
+      "ALB",
+      "A/G Ratio"
+    ],
+    "Top3": [
+      "DB",
+      "TB",
+      "Age"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "DB",
+        "Score": 0.6915
+      },
+      {
+        "Feature": "TB",
+        "Score": 0.6045
+      },
+      {
+        "Feature": "Age",
+        "Score": 0.3328
+      },
+      {
+        "Feature": "A/G Ratio",
+        "Score": 0.2386
+      },
+      {
+        "Feature": "ALB",
+        "Score": 0.2048
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      0,
+      2,
+      3,
+      8,
+      9
+    ],
+    "n_classes": 2,
+    "n_features_selected": 5,
+    "n_features_total": 10,
+    "n_train": 405,
+    "n_val": 58,
+    "n_test": 116,
+    "ACC": 0.7155,
+    "BA": 0.5,
+    "MCC": 0.0,
+    "BM": 0.0,
+    "MK": -0.284
+  },
+  "Dermatology__MOGAHHO+TPOPT__seed42": {
+    "Test_ACC": 0.8333,
+    "Test_BA": 0.8538,
+    "Test_MCC": 0.794,
+    "Test_BM": 0.708,
+    "Test_MK": 0.794,
+    "Train_ACC": 0.884,
+    "Train_BA": 0.8987,
+    "Train_MCC": 0.858,
+    "Train_BM": 0.797,
+    "Train_MK": 0.858,
+    "Gap_BA": 0.0449,
+    "Gap_MCC": 0.064,
+    "RT": 5.11,
+    "FS_Time": 0.03,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.08,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "LogisticRegression"
+    },
+    "Features": [
+      "scaling",
+      "itching",
+      "melanin incontinence",
+      "eosinophils in the infiltrate",
+      "elongation of the rete ridges",
+      "disappearance of the granular layer",
+      "saw-tooth appearance of retes",
+      "perifollicular parakeratosis"
+    ],
+    "Top3": [
+      "scaling",
+      "perifollicular parakeratosis",
+      "disappearance of the granular layer"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "scaling",
+        "Score": 0.9776
+      },
+      {
+        "Feature": "perifollicular parakeratosis",
+        "Score": 0.9615
+      },
+      {
+        "Feature": "disappearance of the granular layer",
+        "Score": 0.838
+      },
+      {
+        "Feature": "elongation of the rete ridges",
+        "Score": 0.7275
+      },
+      {
+        "Feature": "eosinophils in the infiltrate",
+        "Score": 0.2364
+      },
+      {
+        "Feature": "itching",
+        "Score": 0.1147
+      },
+      {
+        "Feature": "saw-tooth appearance of retes",
+        "Score": 0.0617
+      },
+      {
+        "Feature": "melanin incontinence",
+        "Score": 0.056
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      1,
+      3,
+      11,
+      12,
+      20,
+      25,
+      28,
+      30
+    ],
+    "n_classes": 6,
+    "n_features_selected": 8,
+    "n_features_total": 34,
+    "n_train": 250,
+    "n_val": 36,
+    "n_test": 72,
+    "ACC": 0.8333,
+    "BA": 0.8538,
+    "MCC": 0.794,
+    "BM": 0.708,
+    "MK": 0.794
+  },
+  "Breast Cancer__MOGAHHO+TPOPT__seed42": {
+    "Test_ACC": 0.9489,
+    "Test_BA": 0.9511,
+    "Test_MCC": 0.89,
+    "Test_BM": 0.902,
+    "Test_MK": 0.879,
+    "Train_ACC": 0.9476,
+    "Train_BA": 0.9459,
+    "Train_MCC": 0.886,
+    "Train_BM": 0.892,
+    "Train_MK": 0.88,
+    "Gap_BA": -0.0052,
+    "Gap_MCC": -0.005,
+    "RT": 5.2,
+    "FS_Time": 0.03,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.16,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "RandomForestClassifier"
+    },
+    "Features": [
+      "Uniformity_of_cell_shape",
+      "Bland_chromatin"
+    ],
+    "Top3": [
+      "Uniformity_of_cell_shape",
+      "Bland_chromatin"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "Uniformity_of_cell_shape",
+        "Score": 1.0
+      },
+      {
+        "Feature": "Bland_chromatin",
+        "Score": 0.0
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      2,
+      6
+    ],
+    "n_classes": 2,
+    "n_features_selected": 2,
+    "n_features_total": 9,
+    "n_train": 477,
+    "n_val": 69,
+    "n_test": 137,
+    "ACC": 0.9489,
+    "BA": 0.9511,
+    "MCC": 0.89,
+    "BM": 0.902,
+    "MK": 0.879
+  },
+  "Cardiotocography__MOGAHHO+TPOPT__seed42": {
+    "Test_ACC": 0.9742,
+    "Test_BA": 0.9425,
+    "Test_MCC": 0.929,
+    "Test_BM": 0.885,
+    "Test_MK": 0.929,
+    "Train_ACC": 0.998,
+    "Train_BA": 0.9952,
+    "Train_MCC": 0.995,
+    "Train_BM": 0.99,
+    "Train_MK": 0.995,
+    "Gap_BA": 0.0527,
+    "Gap_MCC": 0.066,
+    "RT": 5.5,
+    "FS_Time": 0.17,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.33,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "LGBMClassifier"
+    },
+    "Features": [
+      "AC",
+      "DL",
+      "DS",
+      "ALTV",
+      "Median",
+      "CLASS"
+    ],
+    "Top3": [
+      "CLASS",
+      "ALTV",
+      "AC"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "CLASS",
+        "Score": 0.8487
+      },
+      {
+        "Feature": "ALTV",
+        "Score": 0.6052
+      },
+      {
+        "Feature": "AC",
+        "Score": 0.5106
+      },
+      {
+        "Feature": "Median",
+        "Score": 0.2478
+      },
+      {
+        "Feature": "DS",
+        "Score": 0.2145
+      },
+      {
+        "Feature": "DL",
+        "Score": 0.0
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      1,
+      4,
+      5,
+      9,
+      18,
+      21
+    ],
+    "n_classes": 3,
+    "n_features_selected": 6,
+    "n_features_total": 22,
+    "n_train": 1487,
+    "n_val": 213,
+    "n_test": 426,
+    "ACC": 0.9742,
+    "BA": 0.9425,
+    "MCC": 0.929,
+    "BM": 0.885,
+    "MK": 0.929
+  },
+  "Hepatitis__MOGAHHO+TPOPT__seed42": {
+    "Test_ACC": 0.8125,
+    "Test_BA": 0.7564,
+    "Test_MCC": 0.462,
+    "Test_BM": 0.513,
+    "Test_MK": 0.417,
+    "Train_ACC": 0.8929,
+    "Train_BA": 0.7116,
+    "Train_MCC": 0.545,
+    "Train_BM": 0.423,
+    "Train_MK": 0.702,
+    "Gap_BA": -0.0448,
+    "Gap_MCC": 0.083,
+    "RT": 5.13,
+    "FS_Time": 0.02,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.1,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "AdaBoostClassifier"
+    },
+    "Features": [
+      "Anorexia",
+      "Ascites"
+    ],
+    "Top3": [
+      "Ascites",
+      "Anorexia"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "Ascites",
+        "Score": 1.0
+      },
+      {
+        "Feature": "Anorexia",
+        "Score": 0.0
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      6,
+      11
+    ],
+    "n_classes": 2,
+    "n_features_selected": 2,
+    "n_features_total": 19,
+    "n_train": 56,
+    "n_val": 8,
+    "n_test": 16,
+    "ACC": 0.8125,
+    "BA": 0.7564,
+    "MCC": 0.462,
+    "BM": 0.513,
+    "MK": 0.417
+  },
+  "Heart__MOGAHHO+TPOPT__seed42": {
+    "Test_ACC": 0.8,
+    "Test_BA": 0.7902,
+    "Test_MCC": 0.614,
+    "Test_BM": 0.58,
+    "Test_MK": 0.65,
+    "Train_ACC": 0.7391,
+    "Train_BA": 0.7302,
+    "Train_MCC": 0.475,
+    "Train_BM": 0.46,
+    "Train_MK": 0.489,
+    "Gap_BA": -0.06,
+    "Gap_MCC": -0.14,
+    "RT": 5.2,
+    "FS_Time": 0.04,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.15,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "MLPClassifier"
+    },
+    "Features": [
+      "exang",
+      "oldpeak",
+      "slope"
+    ],
+    "Top3": [
+      "exang",
+      "oldpeak",
+      "slope"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "exang",
+        "Score": 0.9764
+      },
+      {
+        "Feature": "oldpeak",
+        "Score": 0.5713
+      },
+      {
+        "Feature": "slope",
+        "Score": 0.0687
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      8,
+      9,
+      10
+    ],
+    "n_classes": 2,
+    "n_features_selected": 3,
+    "n_features_total": 13,
+    "n_train": 207,
+    "n_val": 30,
+    "n_test": 60,
+    "ACC": 0.8,
+    "BA": 0.7902,
+    "MCC": 0.614,
+    "BM": 0.58,
+    "MK": 0.65
+  },
+  "Lymphography__MOGAHHO+TPOPT__seed42": {
+    "Test_ACC": 0.7667,
+    "Test_BA": 0.5245,
+    "Test_MCC": 0.54,
+    "Test_BM": 0.049,
+    "Test_MK": 0.54,
+    "Train_ACC": 0.7573,
+    "Train_BA": 0.6284,
+    "Train_MCC": 0.543,
+    "Train_BM": 0.257,
+    "Train_MK": 0.543,
+    "Gap_BA": 0.1039,
+    "Gap_MCC": 0.003,
+    "RT": 5.13,
+    "FS_Time": 0.03,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.1,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "LinearDiscriminantAnalysis"
+    },
+    "Features": [
+      "bl. of lymph. c",
+      "by pass",
+      "early uptake in",
+      "changes in lym",
+      "changes in stru",
+      "exclusion of no"
+    ],
+    "Top3": [
+      "exclusion of no",
+      "changes in stru",
+      "early uptake in"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "exclusion of no",
+        "Score": 0.8711
+      },
+      {
+        "Feature": "changes in stru",
+        "Score": 0.6517
+      },
+      {
+        "Feature": "early uptake in",
+        "Score": 0.4282
+      },
+      {
+        "Feature": "changes in lym",
+        "Score": 0.2968
+      },
+      {
+        "Feature": "bl. of lymph. c",
+        "Score": 0.1005
+      },
+      {
+        "Feature": "by pass",
+        "Score": 0.0504
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      2,
+      4,
+      7,
+      10,
+      14,
+      17
+    ],
+    "n_classes": 4,
+    "n_features_selected": 6,
+    "n_features_total": 18,
+    "n_train": 103,
+    "n_val": 15,
+    "n_test": 30,
+    "ACC": 0.7667,
+    "BA": 0.5245,
+    "MCC": 0.54,
+    "BM": 0.049,
+    "MK": 0.54
+  },
+  "Diabetic__MOGAHHO+TPOPT__seed123": {
+    "Test_ACC": 0.7403,
+    "Test_BA": 0.6552,
+    "Test_MCC": 0.395,
+    "Test_BM": 0.31,
+    "Test_MK": 0.504,
+    "Train_ACC": 0.7542,
+    "Train_BA": 0.6757,
+    "Train_MCC": 0.428,
+    "Train_BM": 0.351,
+    "Train_MK": 0.522,
+    "Gap_BA": 0.0205,
+    "Gap_MCC": 0.033,
+    "RT": 5.24,
+    "FS_Time": 0.08,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.17,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "ExtraTreesClassifier"
+    },
+    "Features": [
+      "Glucose",
+      "SkinThickness",
+      "Insulin",
+      "DiabetesPedigreeFunction",
+      "Age"
+    ],
+    "Top3": [
+      "Glucose",
+      "Age",
+      "DiabetesPedigreeFunction"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "Glucose",
+        "Score": 0.8941
+      },
+      {
+        "Feature": "Age",
+        "Score": 0.4409
+      },
+      {
+        "Feature": "DiabetesPedigreeFunction",
+        "Score": 0.2861
+      },
+      {
+        "Feature": "Insulin",
+        "Score": 0.1395
+      },
+      {
+        "Feature": "SkinThickness",
+        "Score": 0.0665
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      1,
+      3,
+      4,
+      6,
+      7
+    ],
+    "n_classes": 2,
+    "n_features_selected": 5,
+    "n_features_total": 8,
+    "n_train": 537,
+    "n_val": 77,
+    "n_test": 154,
+    "ACC": 0.7403,
+    "BA": 0.6552,
+    "MCC": 0.395,
+    "BM": 0.31,
+    "MK": 0.504
+  },
+  "ILPD__MOGAHHO+TPOPT__seed123": {
+    "Test_ACC": 0.6379,
+    "Test_BA": 0.5827,
+    "Test_MCC": 0.158,
+    "Test_BM": 0.165,
+    "Test_MK": 0.151,
+    "Train_ACC": 0.9506,
+    "Train_BA": 0.9629,
+    "Train_MCC": 0.889,
+    "Train_BM": 0.926,
+    "Train_MK": 0.853,
+    "Gap_BA": 0.3802,
+    "Gap_MCC": 0.731,
+    "RT": 5.16,
+    "FS_Time": 0.07,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.1,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "RandomForestClassifier"
+    },
+    "Features": [
+      "Gender",
+      "TB",
+      "DB",
+      "Alkphos",
+      "Sgpt",
+      "TP",
+      "A/G Ratio"
+    ],
+    "Top3": [
+      "DB",
+      "Alkphos",
+      "TB"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "DB",
+        "Score": 0.7224
+      },
+      {
+        "Feature": "Alkphos",
+        "Score": 0.6943
+      },
+      {
+        "Feature": "TB",
+        "Score": 0.6923
+      },
+      {
+        "Feature": "Sgpt",
+        "Score": 0.6268
+      },
+      {
+        "Feature": "A/G Ratio",
+        "Score": 0.6092
+      },
+      {
+        "Feature": "Gender",
+        "Score": 0.3646
+      },
+      {
+        "Feature": "TP",
+        "Score": 0.2759
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      9
+    ],
+    "n_classes": 2,
+    "n_features_selected": 7,
+    "n_features_total": 10,
+    "n_train": 405,
+    "n_val": 58,
+    "n_test": 116,
+    "ACC": 0.6379,
+    "BA": 0.5827,
+    "MCC": 0.158,
+    "BM": 0.165,
+    "MK": 0.151
+  },
+  "Dermatology__MOGAHHO+TPOPT__seed123": {
+    "Test_ACC": 0.9722,
+    "Test_BA": 0.9848,
+    "Test_MCC": 0.966,
+    "Test_BM": 0.97,
+    "Test_MK": 0.966,
+    "Train_ACC": 0.972,
+    "Train_BA": 0.9774,
+    "Train_MCC": 0.965,
+    "Train_BM": 0.955,
+    "Train_MK": 0.965,
+    "Gap_BA": -0.0075,
+    "Gap_MCC": -0.001,
+    "RT": 5.37,
+    "FS_Time": 0.06,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.32,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "BernoulliNB"
+    },
+    "Features": [
+      "scaling",
+      "itching",
+      "koebner phenomenon",
+      "follicular papules",
+      "oral-mucosal involvement",
+      "knee elbow involvement",
+      "scalp involvement",
+      "family history",
+      "pnl infiltrate",
+      "fibrosis of the papillary dermis",
+      "exocytosis",
+      "hyperkeratosis",
+      "parakeratosis",
+      "munro microabcess",
+      "disappearance of the granular layer",
+      "saw-tooth appearance of retes",
+      "inflammatory monoluclear infiltrate"
+    ],
+    "Top3": [
+      "follicular papules",
+      "fibrosis of the papillary dermis",
+      "pnl infiltrate"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "follicular papules",
+        "Score": 0.8904
+      },
+      {
+        "Feature": "fibrosis of the papillary dermis",
+        "Score": 0.8812
+      },
+      {
+        "Feature": "pnl infiltrate",
+        "Score": 0.8646
+      },
+      {
+        "Feature": "scaling",
+        "Score": 0.8147
+      },
+      {
+        "Feature": "munro microabcess",
+        "Score": 0.807
+      },
+      {
+        "Feature": "scalp involvement",
+        "Score": 0.7778
+      },
+      {
+        "Feature": "parakeratosis",
+        "Score": 0.745
+      },
+      {
+        "Feature": "disappearance of the granular layer",
+        "Score": 0.7316
+      },
+      {
+        "Feature": "knee elbow involvement",
+        "Score": 0.6023
+      },
+      {
+        "Feature": "exocytosis",
+        "Score": 0.4544
+      },
+      {
+        "Feature": "family history",
+        "Score": 0.248
+      },
+      {
+        "Feature": "inflammatory monoluclear infiltrate",
+        "Score": 0.2406
+      },
+      {
+        "Feature": "hyperkeratosis",
+        "Score": 0.2292
+      },
+      {
+        "Feature": "koebner phenomenon",
+        "Score": 0.2279
+      },
+      {
+        "Feature": "itching",
+        "Score": 0.1719
+      },
+      {
+        "Feature": "oral-mucosal involvement",
+        "Score": 0.0971
+      },
+      {
+        "Feature": "saw-tooth appearance of retes",
+        "Score": 0.0945
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      1,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      13,
+      14,
+      15,
+      17,
+      18,
+      23,
+      25,
+      28,
+      31
+    ],
+    "n_classes": 6,
+    "n_features_selected": 17,
+    "n_features_total": 34,
+    "n_train": 250,
+    "n_val": 36,
+    "n_test": 72,
+    "ACC": 0.9722,
+    "BA": 0.9848,
+    "MCC": 0.966,
+    "BM": 0.97,
+    "MK": 0.966
+  },
+  "Breast Cancer__MOGAHHO+TPOPT__seed123": {
+    "Test_ACC": 0.9708,
+    "Test_BA": 0.9631,
+    "Test_MCC": 0.936,
+    "Test_BM": 0.926,
+    "Test_MK": 0.945,
+    "Train_ACC": 0.9308,
+    "Train_BA": 0.9136,
+    "Train_MCC": 0.847,
+    "Train_BM": 0.827,
+    "Train_MK": 0.867,
+    "Gap_BA": -0.0495,
+    "Gap_MCC": -0.089,
+    "RT": 4.58,
+    "FS_Time": 0.07,
+    "HPO_Time": 0.0,
+    "Train_Time": 4.51,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "LinearDiscriminantAnalysis"
+    },
+    "Features": [
+      "Uniformity_of_cell_shape",
+      "Bland_chromatin",
+      "Normal_nucleoli"
+    ],
+    "Top3": [
+      "Uniformity_of_cell_shape",
+      "Bland_chromatin",
+      "Normal_nucleoli"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "Uniformity_of_cell_shape",
+        "Score": 0.872
+      },
+      {
+        "Feature": "Bland_chromatin",
+        "Score": 0.3922
+      },
+      {
+        "Feature": "Normal_nucleoli",
+        "Score": 0.128
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      2,
+      6,
+      7
+    ],
+    "n_classes": 2,
+    "n_features_selected": 3,
+    "n_features_total": 9,
+    "n_train": 477,
+    "n_val": 69,
+    "n_test": 137,
+    "ACC": 0.9708,
+    "BA": 0.9631,
+    "MCC": 0.936,
+    "BM": 0.926,
+    "MK": 0.945
+  },
+  "Cardiotocography__MOGAHHO+TPOPT__seed123": {
+    "Test_ACC": 0.9812,
+    "Test_BA": 0.9602,
+    "Test_MCC": 0.948,
+    "Test_BM": 0.92,
+    "Test_MK": 0.948,
+    "Train_ACC": 0.998,
+    "Train_BA": 0.9965,
+    "Train_MCC": 0.995,
+    "Train_BM": 0.993,
+    "Train_MK": 0.995,
+    "Gap_BA": 0.0363,
+    "Gap_MCC": 0.046,
+    "RT": 5.51,
+    "FS_Time": 0.18,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.34,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "HistGradientBoostingClassifier"
+    },
+    "Features": [
+      "AC",
+      "FM",
+      "UC",
+      "DL",
+      "DP",
+      "ASTV",
+      "ALTV",
+      "Width",
+      "Min",
+      "Mode",
+      "Variance",
+      "CLASS"
+    ],
+    "Top3": [
+      "CLASS",
+      "DP",
+      "ASTV"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "CLASS",
+        "Score": 0.9141
+      },
+      {
+        "Feature": "DP",
+        "Score": 0.7161
+      },
+      {
+        "Feature": "ASTV",
+        "Score": 0.702
+      },
+      {
+        "Feature": "ALTV",
+        "Score": 0.61
+      },
+      {
+        "Feature": "AC",
+        "Score": 0.5288
+      },
+      {
+        "Feature": "Mode",
+        "Score": 0.3415
+      },
+      {
+        "Feature": "UC",
+        "Score": 0.2879
+      },
+      {
+        "Feature": "Variance",
+        "Score": 0.2465
+      },
+      {
+        "Feature": "FM",
+        "Score": 0.1867
+      },
+      {
+        "Feature": "DL",
+        "Score": 0.0358
+      },
+      {
+        "Feature": "Width",
+        "Score": 0.0166
+      },
+      {
+        "Feature": "Min",
+        "Score": 0.0074
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      9,
+      11,
+      12,
+      16,
+      19,
+      21
+    ],
+    "n_classes": 3,
+    "n_features_selected": 12,
+    "n_features_total": 22,
+    "n_train": 1487,
+    "n_val": 213,
+    "n_test": 426,
+    "ACC": 0.9812,
+    "BA": 0.9602,
+    "MCC": 0.948,
+    "BM": 0.92,
+    "MK": 0.948
+  },
+  "Hepatitis__MOGAHHO+TPOPT__seed123": {
+    "Test_ACC": 0.875,
+    "Test_BA": 0.6667,
+    "Test_MCC": 0.537,
+    "Test_BM": 0.333,
+    "Test_MK": 0.867,
+    "Train_ACC": 0.875,
+    "Train_BA": 0.7459,
+    "Train_MCC": 0.516,
+    "Train_BM": 0.492,
+    "Train_MK": 0.542,
+    "Gap_BA": 0.0792,
+    "Gap_MCC": -0.021,
+    "RT": 5.05,
+    "FS_Time": 0.02,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.03,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "BernoulliNB"
+    },
+    "Features": [
+      "Anorexia",
+      "Ascites"
+    ],
+    "Top3": [
+      "Ascites",
+      "Anorexia"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "Ascites",
+        "Score": 1.0
+      },
+      {
+        "Feature": "Anorexia",
+        "Score": 0.0
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      6,
+      11
+    ],
+    "n_classes": 2,
+    "n_features_selected": 2,
+    "n_features_total": 19,
+    "n_train": 56,
+    "n_val": 8,
+    "n_test": 16,
+    "ACC": 0.875,
+    "BA": 0.6667,
+    "MCC": 0.537,
+    "BM": 0.333,
+    "MK": 0.867
+  },
+  "Heart__MOGAHHO+TPOPT__seed123": {
+    "Test_ACC": 0.8833,
+    "Test_BA": 0.8817,
+    "Test_MCC": 0.766,
+    "Test_BM": 0.763,
+    "Test_MK": 0.768,
+    "Train_ACC": 0.8357,
+    "Train_BA": 0.8306,
+    "Train_MCC": 0.67,
+    "Train_BM": 0.661,
+    "Train_MK": 0.678,
+    "Gap_BA": -0.0511,
+    "Gap_MCC": -0.096,
+    "RT": 5.17,
+    "FS_Time": 0.05,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.12,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "RandomForestClassifier"
+    },
+    "Features": [
+      "cp",
+      "exang",
+      "oldpeak",
+      "ca"
+    ],
+    "Top3": [
+      "ca",
+      "oldpeak",
+      "exang"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "ca",
+        "Score": 1.0
+      },
+      {
+        "Feature": "oldpeak",
+        "Score": 0.2637
+      },
+      {
+        "Feature": "exang",
+        "Score": 0.1938
+      },
+      {
+        "Feature": "cp",
+        "Score": 0.0
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      2,
+      8,
+      9,
+      11
+    ],
+    "n_classes": 2,
+    "n_features_selected": 4,
+    "n_features_total": 13,
+    "n_train": 207,
+    "n_val": 30,
+    "n_test": 60,
+    "ACC": 0.8833,
+    "BA": 0.8817,
+    "MCC": 0.766,
+    "BM": 0.763,
+    "MK": 0.768
+  },
+  "Lymphography__MOGAHHO+TPOPT__seed123": {
+    "Test_ACC": 0.8,
+    "Test_BA": 0.5441,
+    "Test_MCC": 0.602,
+    "Test_BM": 0.088,
+    "Test_MK": 0.602,
+    "Train_ACC": 0.7864,
+    "Train_BA": 0.4034,
+    "Train_MCC": 0.583,
+    "Train_BM": -0.193,
+    "Train_MK": 0.583,
+    "Gap_BA": -0.1407,
+    "Gap_MCC": -0.019,
+    "RT": 5.16,
+    "FS_Time": 0.04,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.12,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "RandomForestClassifier"
+    },
+    "Features": [
+      "early uptake in",
+      "changes in node.1",
+      "exclusion of no"
+    ],
+    "Top3": [
+      "exclusion of no",
+      "early uptake in",
+      "changes in node.1"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "exclusion of no",
+        "Score": 0.9079
+      },
+      {
+        "Feature": "early uptake in",
+        "Score": 0.4205
+      },
+      {
+        "Feature": "changes in node.1",
+        "Score": 0.1693
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      7,
+      13,
+      17
+    ],
+    "n_classes": 4,
+    "n_features_selected": 3,
+    "n_features_total": 18,
+    "n_train": 103,
+    "n_val": 15,
+    "n_test": 30,
+    "ACC": 0.8,
+    "BA": 0.5441,
+    "MCC": 0.602,
+    "BM": 0.088,
+    "MK": 0.602
+  },
+  "Diabetic__MOGAHHO+TPOPT__seed456": {
+    "Test_ACC": 0.6494,
+    "Test_BA": 0.5,
+    "Test_MCC": 0.0,
+    "Test_BM": 0.0,
+    "Test_MK": -0.351,
+    "Train_ACC": 0.6518,
+    "Train_BA": 0.5,
+    "Train_MCC": 0.0,
+    "Train_BM": 0.0,
+    "Train_MK": -0.348,
+    "Gap_BA": 0.0,
+    "Gap_MCC": 0.0,
+    "RT": 5.24,
+    "FS_Time": 0.09,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.15,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "ExtraTreesClassifier"
+    },
+    "Features": [
+      "Glucose",
+      "BMI"
+    ],
+    "Top3": [
+      "Glucose",
+      "BMI"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "Glucose",
+        "Score": 1.0
+      },
+      {
+        "Feature": "BMI",
+        "Score": 0.0
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      1,
+      5
+    ],
+    "n_classes": 2,
+    "n_features_selected": 2,
+    "n_features_total": 8,
+    "n_train": 537,
+    "n_val": 77,
+    "n_test": 154,
+    "ACC": 0.6494,
+    "BA": 0.5,
+    "MCC": 0.0,
+    "BM": 0.0,
+    "MK": -0.351
+  },
+  "ILPD__MOGAHHO+TPOPT__seed456": {
+    "Test_ACC": 0.7155,
+    "Test_BA": 0.5,
+    "Test_MCC": 0.0,
+    "Test_BM": 0.0,
+    "Test_MK": -0.284,
+    "Train_ACC": 0.716,
+    "Train_BA": 0.5,
+    "Train_MCC": 0.0,
+    "Train_BM": 0.0,
+    "Train_MK": -0.284,
+    "Gap_BA": 0.0,
+    "Gap_MCC": 0.0,
+    "RT": 5.6,
+    "FS_Time": 0.08,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.52,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "MultinomialNB"
+    },
+    "Features": [
+      "Age",
+      "DB",
+      "Alkphos",
+      "Sgpt",
+      "Sgot",
+      "TP",
+      "ALB",
+      "A/G Ratio"
+    ],
+    "Top3": [
+      "DB",
+      "Alkphos",
+      "Sgpt"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "DB",
+        "Score": 0.9409
+      },
+      {
+        "Feature": "Alkphos",
+        "Score": 0.716
+      },
+      {
+        "Feature": "Sgpt",
+        "Score": 0.6141
+      },
+      {
+        "Feature": "A/G Ratio",
+        "Score": 0.5935
+      },
+      {
+        "Feature": "Sgot",
+        "Score": 0.5593
+      },
+      {
+        "Feature": "ALB",
+        "Score": 0.5404
+      },
+      {
+        "Feature": "Age",
+        "Score": 0.5107
+      },
+      {
+        "Feature": "TP",
+        "Score": 0.1686
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "n_classes": 2,
+    "n_features_selected": 8,
+    "n_features_total": 10,
+    "n_train": 405,
+    "n_val": 58,
+    "n_test": 116,
+    "ACC": 0.7155,
+    "BA": 0.5,
+    "MCC": 0.0,
+    "BM": 0.0,
+    "MK": -0.284
+  },
+  "Dermatology__MOGAHHO+TPOPT__seed456": {
+    "Test_ACC": 0.875,
+    "Test_BA": 0.8111,
+    "Test_MCC": 0.846,
+    "Test_BM": 0.622,
+    "Test_MK": 0.846,
+    "Train_ACC": 0.952,
+    "Train_BA": 0.947,
+    "Train_MCC": 0.94,
+    "Train_BM": 0.894,
+    "Train_MK": 0.94,
+    "Gap_BA": 0.1359,
+    "Gap_MCC": 0.094,
+    "RT": 5.19,
+    "FS_Time": 0.06,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.13,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "LogisticRegression"
+    },
+    "Features": [
+      "itching",
+      "polygonal papules",
+      "scalp involvement",
+      "eosinophils in the infiltrate",
+      "pnl infiltrate",
+      "acanthosis",
+      "clubbing of the rete ridges",
+      "thinning of the suprapapillary epidermis",
+      "spongiform pustule",
+      "vacuolisation and damage of the basal layer",
+      "spongiosis",
+      "band-like infiltrate",
+      "age"
+    ],
+    "Top3": [
+      "thinning of the suprapapillary epidermis",
+      "clubbing of the rete ridges",
+      "pnl infiltrate"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "thinning of the suprapapillary epidermis",
+        "Score": 0.794
+      },
+      {
+        "Feature": "clubbing of the rete ridges",
+        "Score": 0.7883
+      },
+      {
+        "Feature": "pnl infiltrate",
+        "Score": 0.7528
+      },
+      {
+        "Feature": "scalp involvement",
+        "Score": 0.7092
+      },
+      {
+        "Feature": "spongiform pustule",
+        "Score": 0.6277
+      },
+      {
+        "Feature": "age",
+        "Score": 0.3896
+      },
+      {
+        "Feature": "spongiosis",
+        "Score": 0.2818
+      },
+      {
+        "Feature": "acanthosis",
+        "Score": 0.2321
+      },
+      {
+        "Feature": "eosinophils in the infiltrate",
+        "Score": 0.2158
+      },
+      {
+        "Feature": "itching",
+        "Score": 0.1473
+      },
+      {
+        "Feature": "band-like infiltrate",
+        "Score": 0.0666
+      },
+      {
+        "Feature": "polygonal papules",
+        "Score": 0.064
+      },
+      {
+        "Feature": "vacuolisation and damage of the basal layer",
+        "Score": 0.0615
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      3,
+      5,
+      9,
+      12,
+      13,
+      16,
+      19,
+      21,
+      22,
+      26,
+      27,
+      32,
+      33
+    ],
+    "n_classes": 6,
+    "n_features_selected": 13,
+    "n_features_total": 34,
+    "n_train": 250,
+    "n_val": 36,
+    "n_test": 72,
+    "ACC": 0.875,
+    "BA": 0.8111,
+    "MCC": 0.846,
+    "BM": 0.622,
+    "MK": 0.846
+  },
+  "Breast Cancer__MOGAHHO+TPOPT__seed456": {
+    "Test_ACC": 0.9489,
+    "Test_BA": 0.9511,
+    "Test_MCC": 0.89,
+    "Test_BM": 0.902,
+    "Test_MK": 0.879,
+    "Train_ACC": 0.9476,
+    "Train_BA": 0.9403,
+    "Train_MCC": 0.884,
+    "Train_BM": 0.881,
+    "Train_MK": 0.888,
+    "Gap_BA": -0.0107,
+    "Gap_MCC": -0.006,
+    "RT": 5.17,
+    "FS_Time": 0.09,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.08,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "LogisticRegression"
+    },
+    "Features": [
+      "Marginal_adhesion",
+      "Bare_nuclei",
+      "Mitoses"
+    ],
+    "Top3": [
+      "Bare_nuclei",
+      "Marginal_adhesion",
+      "Mitoses"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "Bare_nuclei",
+        "Score": 0.8505
+      },
+      {
+        "Feature": "Marginal_adhesion",
+        "Score": 0.6554
+      },
+      {
+        "Feature": "Mitoses",
+        "Score": 0.1882
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      3,
+      5,
+      8
+    ],
+    "n_classes": 2,
+    "n_features_selected": 3,
+    "n_features_total": 9,
+    "n_train": 477,
+    "n_val": 69,
+    "n_test": 137,
+    "ACC": 0.9489,
+    "BA": 0.9511,
+    "MCC": 0.89,
+    "BM": 0.902,
+    "MK": 0.879
+  },
+  "Cardiotocography__MOGAHHO+TPOPT__seed456": {
+    "Test_ACC": 0.9812,
+    "Test_BA": 0.9641,
+    "Test_MCC": 0.948,
+    "Test_BM": 0.928,
+    "Test_MK": 0.948,
+    "Train_ACC": 0.9892,
+    "Train_BA": 0.9745,
+    "Train_MCC": 0.971,
+    "Train_BM": 0.949,
+    "Train_MK": 0.971,
+    "Gap_BA": 0.0104,
+    "Gap_MCC": 0.022,
+    "RT": 5.33,
+    "FS_Time": 0.08,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.24,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "LGBMClassifier"
+    },
+    "Features": [
+      "AC",
+      "FM",
+      "DL",
+      "ASTV",
+      "MSTV",
+      "Nzeros",
+      "Variance",
+      "CLASS"
+    ],
+    "Top3": [
+      "CLASS",
+      "ASTV",
+      "AC"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "CLASS",
+        "Score": 0.8948
+      },
+      {
+        "Feature": "ASTV",
+        "Score": 0.7104
+      },
+      {
+        "Feature": "AC",
+        "Score": 0.5612
+      },
+      {
+        "Feature": "Variance",
+        "Score": 0.2965
+      },
+      {
+        "Feature": "FM",
+        "Score": 0.2111
+      },
+      {
+        "Feature": "Nzeros",
+        "Score": 0.1398
+      },
+      {
+        "Feature": "MSTV",
+        "Score": 0.1351
+      },
+      {
+        "Feature": "DL",
+        "Score": 0.0693
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      15,
+      19,
+      21
+    ],
+    "n_classes": 3,
+    "n_features_selected": 8,
+    "n_features_total": 22,
+    "n_train": 1487,
+    "n_val": 213,
+    "n_test": 426,
+    "ACC": 0.9812,
+    "BA": 0.9641,
+    "MCC": 0.948,
+    "BM": 0.928,
+    "MK": 0.948
+  },
+  "Hepatitis__MOGAHHO+TPOPT__seed456": {
+    "Test_ACC": 0,
+    "Test_BA": 0,
+    "Test_MCC": 0,
+    "Test_BM": -1,
+    "Test_MK": 0,
+    "Train_ACC": 0,
+    "Train_BA": 0,
+    "Train_MCC": 0,
+    "Train_BM": -1,
+    "Train_MK": 0,
+    "Gap_BA": 0,
+    "Gap_MCC": 0,
+    "RT": 0.01,
+    "FS_Time": 0.01,
+    "HPO_Time": 0.0,
+    "Train_Time": 0.0,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "Failed: Hyperparameter 'n_components' has illegal settings"
+    },
+    "Features": [
+      "Ascites"
+    ],
+    "Top3": [
+      "Ascites"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "Ascites",
+        "Score": 0.0
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      11
+    ],
+    "n_classes": 2,
+    "n_features_selected": 1,
+    "n_features_total": 19,
+    "n_train": 56,
+    "n_val": 8,
+    "n_test": 16,
+    "ACC": 0,
+    "BA": 0,
+    "MCC": 0,
+    "BM": -1,
+    "MK": 0
+  },
+  "Heart__MOGAHHO+TPOPT__seed456": {
+    "Test_ACC": 0.7833,
+    "Test_BA": 0.7812,
+    "Test_MCC": 0.564,
+    "Test_BM": 0.562,
+    "Test_MK": 0.566,
+    "Train_ACC": 0.8213,
+    "Train_BA": 0.8141,
+    "Train_MCC": 0.643,
+    "Train_BM": 0.628,
+    "Train_MK": 0.658,
+    "Gap_BA": 0.0328,
+    "Gap_MCC": 0.079,
+    "RT": 3.72,
+    "FS_Time": 0.02,
+    "HPO_Time": 0.0,
+    "Train_Time": 3.7,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "RandomForestClassifier"
+    },
+    "Features": [
+      "cp",
+      "restecg",
+      "exang",
+      "slope",
+      "ca"
+    ],
+    "Top3": [
+      "ca",
+      "exang",
+      "cp"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "ca",
+        "Score": 0.8677
+      },
+      {
+        "Feature": "exang",
+        "Score": 0.7075
+      },
+      {
+        "Feature": "cp",
+        "Score": 0.6974
+      },
+      {
+        "Feature": "slope",
+        "Score": 0.5529
+      },
+      {
+        "Feature": "restecg",
+        "Score": 0.2458
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      2,
+      6,
+      8,
+      10,
+      11
+    ],
+    "n_classes": 2,
+    "n_features_selected": 5,
+    "n_features_total": 13,
+    "n_train": 207,
+    "n_val": 30,
+    "n_test": 60,
+    "ACC": 0.7833,
+    "BA": 0.7812,
+    "MCC": 0.564,
+    "BM": 0.562,
+    "MK": 0.566
+  },
+  "Lymphography__MOGAHHO+TPOPT__seed456": {
+    "Test_ACC": 0.8333,
+    "Test_BA": 0.5882,
+    "Test_MCC": 0.716,
+    "Test_BM": 0.176,
+    "Test_MK": 0.716,
+    "Train_ACC": 0.7379,
+    "Train_BA": 0.3811,
+    "Train_MCC": 0.489,
+    "Train_BM": -0.238,
+    "Train_MK": 0.489,
+    "Gap_BA": -0.2071,
+    "Gap_MCC": -0.228,
+    "RT": 5.21,
+    "FS_Time": 0.02,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.19,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "DecisionTreeClassifier"
+    },
+    "Features": [
+      "extravasates",
+      "lym.nodes dimin",
+      "changes in lym",
+      "changes in node.1"
+    ],
+    "Top3": [
+      "lym.nodes dimin",
+      "changes in lym",
+      "extravasates"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "lym.nodes dimin",
+        "Score": 0.8862
+      },
+      {
+        "Feature": "changes in lym",
+        "Score": 0.3823
+      },
+      {
+        "Feature": "extravasates",
+        "Score": 0.2672
+      },
+      {
+        "Feature": "changes in node.1",
+        "Score": 0.069
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      5,
+      8,
+      10,
+      13
+    ],
+    "n_classes": 4,
+    "n_features_selected": 4,
+    "n_features_total": 18,
+    "n_train": 103,
+    "n_val": 15,
+    "n_test": 30,
+    "ACC": 0.8333,
+    "BA": 0.5882,
+    "MCC": 0.716,
+    "BM": 0.176,
+    "MK": 0.716
+  },
+  "Diabetic__MOGAHHO+TPOPT__seed789": {
+    "Test_ACC": 0.7468,
+    "Test_BA": 0.6815,
+    "Test_MCC": 0.413,
+    "Test_BM": 0.363,
+    "Test_MK": 0.471,
+    "Train_ACC": 0.7933,
+    "Train_BA": 0.7518,
+    "Train_MCC": 0.53,
+    "Train_BM": 0.504,
+    "Train_MK": 0.559,
+    "Gap_BA": 0.0703,
+    "Gap_MCC": 0.117,
+    "RT": 5.16,
+    "FS_Time": 0.04,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.12,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "ExtraTreesClassifier"
+    },
+    "Features": [
+      "Pregnancies",
+      "Glucose",
+      "Insulin",
+      "BMI"
+    ],
+    "Top3": [
+      "Glucose",
+      "BMI",
+      "Pregnancies"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "Glucose",
+        "Score": 0.7558
+      },
+      {
+        "Feature": "BMI",
+        "Score": 0.4872
+      },
+      {
+        "Feature": "Pregnancies",
+        "Score": 0.367
+      },
+      {
+        "Feature": "Insulin",
+        "Score": 0.0508
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "n_classes": 2,
+    "n_features_selected": 4,
+    "n_features_total": 8,
+    "n_train": 537,
+    "n_val": 77,
+    "n_test": 154,
+    "ACC": 0.7468,
+    "BA": 0.6815,
+    "MCC": 0.413,
+    "BM": 0.363,
+    "MK": 0.471
+  },
+  "ILPD__MOGAHHO+TPOPT__seed789": {
+    "Test_ACC": 0.6466,
+    "Test_BA": 0.4883,
+    "Test_MCC": -0.031,
+    "Test_BM": -0.023,
+    "Test_MK": -0.04,
+    "Train_ACC": 0.7284,
+    "Train_BA": 0.5926,
+    "Train_MCC": 0.237,
+    "Train_BM": 0.185,
+    "Train_MK": 0.302,
+    "Gap_BA": 0.1043,
+    "Gap_MCC": 0.267,
+    "RT": 5.12,
+    "FS_Time": 0.04,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.08,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "LogisticRegression"
+    },
+    "Features": [
+      "Age",
+      "Gender",
+      "DB",
+      "Alkphos",
+      "Sgpt",
+      "TP"
+    ],
+    "Top3": [
+      "DB",
+      "Alkphos",
+      "Sgpt"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "DB",
+        "Score": 0.8779
+      },
+      {
+        "Feature": "Alkphos",
+        "Score": 0.6955
+      },
+      {
+        "Feature": "Sgpt",
+        "Score": 0.5952
+      },
+      {
+        "Feature": "Age",
+        "Score": 0.4728
+      },
+      {
+        "Feature": "Gender",
+        "Score": 0.2517
+      },
+      {
+        "Feature": "TP",
+        "Score": 0.1221
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      7
+    ],
+    "n_classes": 2,
+    "n_features_selected": 6,
+    "n_features_total": 10,
+    "n_train": 405,
+    "n_val": 58,
+    "n_test": 116,
+    "ACC": 0.6466,
+    "BA": 0.4883,
+    "MCC": -0.031,
+    "BM": -0.023,
+    "MK": -0.04
+  },
+  "Dermatology__MOGAHHO+TPOPT__seed789": {
+    "Test_ACC": 0.9028,
+    "Test_BA": 0.8917,
+    "Test_MCC": 0.879,
+    "Test_BM": 0.783,
+    "Test_MK": 0.879,
+    "Train_ACC": 0.996,
+    "Train_BA": 0.9949,
+    "Train_MCC": 0.995,
+    "Train_BM": 0.99,
+    "Train_MK": 0.995,
+    "Gap_BA": 0.1033,
+    "Gap_MCC": 0.116,
+    "RT": 3.81,
+    "FS_Time": 0.03,
+    "HPO_Time": 0.0,
+    "Train_Time": 3.78,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "RandomForestClassifier"
+    },
+    "Features": [
+      "koebner phenomenon",
+      "knee elbow involvement",
+      "eosinophils in the infiltrate",
+      "exocytosis",
+      "hyperkeratosis",
+      "elongation of the rete ridges",
+      "thinning of the suprapapillary epidermis",
+      "disappearance of the granular layer",
+      "spongiosis",
+      "band-like infiltrate",
+      "age"
+    ],
+    "Top3": [
+      "thinning of the suprapapillary epidermis",
+      "disappearance of the granular layer",
+      "knee elbow involvement"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "thinning of the suprapapillary epidermis",
+        "Score": 0.8103
+      },
+      {
+        "Feature": "disappearance of the granular layer",
+        "Score": 0.5823
+      },
+      {
+        "Feature": "knee elbow involvement",
+        "Score": 0.4994
+      },
+      {
+        "Feature": "elongation of the rete ridges",
+        "Score": 0.4968
+      },
+      {
+        "Feature": "age",
+        "Score": 0.3632
+      },
+      {
+        "Feature": "exocytosis",
+        "Score": 0.3429
+      },
+      {
+        "Feature": "spongiosis",
+        "Score": 0.2321
+      },
+      {
+        "Feature": "koebner phenomenon",
+        "Score": 0.2009
+      },
+      {
+        "Feature": "eosinophils in the infiltrate",
+        "Score": 0.1726
+      },
+      {
+        "Feature": "hyperkeratosis",
+        "Score": 0.1696
+      },
+      {
+        "Feature": "band-like infiltrate",
+        "Score": 0.1202
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      4,
+      8,
+      12,
+      15,
+      17,
+      20,
+      21,
+      25,
+      27,
+      32,
+      33
+    ],
+    "n_classes": 6,
+    "n_features_selected": 11,
+    "n_features_total": 34,
+    "n_train": 250,
+    "n_val": 36,
+    "n_test": 72,
+    "ACC": 0.9028,
+    "BA": 0.8917,
+    "MCC": 0.879,
+    "BM": 0.783,
+    "MK": 0.879
+  },
+  "Breast Cancer__MOGAHHO+TPOPT__seed789": {
+    "Test_ACC": 0.9635,
+    "Test_BA": 0.9671,
+    "Test_MCC": 0.922,
+    "Test_BM": 0.934,
+    "Test_MK": 0.91,
+    "Train_ACC": 0.9623,
+    "Train_BA": 0.9585,
+    "Train_MCC": 0.917,
+    "Train_BM": 0.917,
+    "Train_MK": 0.917,
+    "Gap_BA": -0.0086,
+    "Gap_MCC": -0.005,
+    "RT": 3.73,
+    "FS_Time": 0.04,
+    "HPO_Time": 0.0,
+    "Train_Time": 3.7,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "LGBMClassifier"
+    },
+    "Features": [
+      "Uniformity_of_cell_size",
+      "Bare_nuclei"
+    ],
+    "Top3": [
+      "Bare_nuclei",
+      "Uniformity_of_cell_size"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "Bare_nuclei",
+        "Score": 1.0
+      },
+      {
+        "Feature": "Uniformity_of_cell_size",
+        "Score": 0.0
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      1,
+      5
+    ],
+    "n_classes": 2,
+    "n_features_selected": 2,
+    "n_features_total": 9,
+    "n_train": 477,
+    "n_val": 69,
+    "n_test": 137,
+    "ACC": 0.9635,
+    "BA": 0.9671,
+    "MCC": 0.922,
+    "BM": 0.934,
+    "MK": 0.91
+  },
+  "Cardiotocography__MOGAHHO+TPOPT__seed789": {
+    "Test_ACC": 0.9977,
+    "Test_BA": 0.9944,
+    "Test_MCC": 0.994,
+    "Test_BM": 0.989,
+    "Test_MK": 0.994,
+    "Train_ACC": 0.9987,
+    "Train_BA": 0.9981,
+    "Train_MCC": 0.996,
+    "Train_BM": 0.996,
+    "Train_MK": 0.996,
+    "Gap_BA": 0.0038,
+    "Gap_MCC": 0.003,
+    "RT": 5.38,
+    "FS_Time": 0.21,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.16,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "LGBMClassifier"
+    },
+    "Features": [
+      "DP",
+      "ASTV",
+      "MSTV",
+      "MLTV",
+      "Min",
+      "Nzeros",
+      "CLASS"
+    ],
+    "Top3": [
+      "CLASS",
+      "DP",
+      "ASTV"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "CLASS",
+        "Score": 0.9798
+      },
+      {
+        "Feature": "DP",
+        "Score": 0.7485
+      },
+      {
+        "Feature": "ASTV",
+        "Score": 0.7166
+      },
+      {
+        "Feature": "MLTV",
+        "Score": 0.3479
+      },
+      {
+        "Feature": "MSTV",
+        "Score": 0.1374
+      },
+      {
+        "Feature": "Nzeros",
+        "Score": 0.1195
+      },
+      {
+        "Feature": "Min",
+        "Score": 0.0735
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      6,
+      7,
+      8,
+      10,
+      12,
+      15,
+      21
+    ],
+    "n_classes": 3,
+    "n_features_selected": 7,
+    "n_features_total": 22,
+    "n_train": 1487,
+    "n_val": 213,
+    "n_test": 426,
+    "ACC": 0.9977,
+    "BA": 0.9944,
+    "MCC": 0.994,
+    "BM": 0.989,
+    "MK": 0.994
+  },
+  "Hepatitis__MOGAHHO+TPOPT__seed789": {
+    "Test_ACC": 0.75,
+    "Test_BA": 0.4615,
+    "Test_MCC": -0.124,
+    "Test_BM": -0.077,
+    "Test_MK": -0.2,
+    "Train_ACC": 0.875,
+    "Train_BA": 0.6111,
+    "Train_MCC": 0.44,
+    "Train_BM": 0.222,
+    "Train_MK": 0.87,
+    "Gap_BA": 0.1496,
+    "Gap_MCC": 0.564,
+    "RT": 5.14,
+    "FS_Time": 0.02,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.11,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "BaggingClassifier"
+    },
+    "Features": [
+      "Liver Firm",
+      "Alk Phosphate"
+    ],
+    "Top3": [
+      "Alk Phosphate",
+      "Liver Firm"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "Alk Phosphate",
+        "Score": 1.0
+      },
+      {
+        "Feature": "Liver Firm",
+        "Score": 0.0
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      8,
+      14
+    ],
+    "n_classes": 2,
+    "n_features_selected": 2,
+    "n_features_total": 19,
+    "n_train": 56,
+    "n_val": 8,
+    "n_test": 16,
+    "ACC": 0.75,
+    "BA": 0.4615,
+    "MCC": -0.124,
+    "BM": -0.077,
+    "MK": -0.2
+  },
+  "Heart__MOGAHHO+TPOPT__seed789": {
+    "Test_ACC": 0.7667,
+    "Test_BA": 0.7656,
+    "Test_MCC": 0.531,
+    "Test_BM": 0.531,
+    "Test_MK": 0.531,
+    "Train_ACC": 0.8019,
+    "Train_BA": 0.7962,
+    "Train_MCC": 0.601,
+    "Train_BM": 0.592,
+    "Train_MK": 0.61,
+    "Gap_BA": 0.0306,
+    "Gap_MCC": 0.07,
+    "RT": 4.16,
+    "FS_Time": 0.05,
+    "HPO_Time": 0.0,
+    "Train_Time": 4.11,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "LogisticRegression"
+    },
+    "Features": [
+      "cp",
+      "exang",
+      "ca"
+    ],
+    "Top3": [
+      "ca",
+      "exang",
+      "cp"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "ca",
+        "Score": 1.0
+      },
+      {
+        "Feature": "exang",
+        "Score": 0.3343
+      },
+      {
+        "Feature": "cp",
+        "Score": 0.0
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      2,
+      8,
+      11
+    ],
+    "n_classes": 2,
+    "n_features_selected": 3,
+    "n_features_total": 13,
+    "n_train": 207,
+    "n_val": 30,
+    "n_test": 60,
+    "ACC": 0.7667,
+    "BA": 0.7656,
+    "MCC": 0.531,
+    "BM": 0.531,
+    "MK": 0.531
+  },
+  "Lymphography__MOGAHHO+TPOPT__seed789": {
+    "Test_ACC": 0.7333,
+    "Test_BA": 0.5131,
+    "Test_MCC": 0.535,
+    "Test_BM": 0.026,
+    "Test_MK": 0.535,
+    "Train_ACC": 0.7379,
+    "Train_BA": 0.8619,
+    "Train_MCC": 0.516,
+    "Train_BM": 0.724,
+    "Train_MK": 0.516,
+    "Gap_BA": 0.3488,
+    "Gap_MCC": -0.02,
+    "RT": 3.7,
+    "FS_Time": 0.03,
+    "HPO_Time": 0.0,
+    "Train_Time": 3.67,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "LogisticRegression"
+    },
+    "Features": [
+      "regeneration of",
+      "changes in node.1"
+    ],
+    "Top3": [
+      "regeneration of",
+      "changes in node.1"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "regeneration of",
+        "Score": 1.0
+      },
+      {
+        "Feature": "changes in node.1",
+        "Score": 0.0
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      6,
+      13
+    ],
+    "n_classes": 4,
+    "n_features_selected": 2,
+    "n_features_total": 18,
+    "n_train": 103,
+    "n_val": 15,
+    "n_test": 30,
+    "ACC": 0.7333,
+    "BA": 0.5131,
+    "MCC": 0.535,
+    "BM": 0.026,
+    "MK": 0.535
+  },
+  "Diabetic__MOGAHHO+TPOPT__seed1011": {
+    "Test_ACC": 0.7403,
+    "Test_BA": 0.702,
+    "Test_MCC": 0.416,
+    "Test_BM": 0.404,
+    "Test_MK": 0.429,
+    "Train_ACC": 0.7542,
+    "Train_BA": 0.6969,
+    "Train_MCC": 0.432,
+    "Train_BM": 0.394,
+    "Train_MK": 0.475,
+    "Gap_BA": -0.0052,
+    "Gap_MCC": 0.016,
+    "RT": 5.23,
+    "FS_Time": 0.08,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.15,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "LinearDiscriminantAnalysis"
+    },
+    "Features": [
+      "Pregnancies",
+      "Glucose"
+    ],
+    "Top3": [
+      "Glucose",
+      "Pregnancies"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "Glucose",
+        "Score": 1.0
+      },
+      {
+        "Feature": "Pregnancies",
+        "Score": 0.0
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      0,
+      1
+    ],
+    "n_classes": 2,
+    "n_features_selected": 2,
+    "n_features_total": 8,
+    "n_train": 537,
+    "n_val": 77,
+    "n_test": 154,
+    "ACC": 0.7403,
+    "BA": 0.702,
+    "MCC": 0.416,
+    "BM": 0.404,
+    "MK": 0.429
+  },
+  "ILPD__MOGAHHO+TPOPT__seed1011": {
+    "Test_ACC": 0.7155,
+    "Test_BA": 0.573,
+    "Test_MCC": 0.191,
+    "Test_BM": 0.146,
+    "Test_MK": 0.25,
+    "Train_ACC": 0.716,
+    "Train_BA": 0.5813,
+    "Train_MCC": 0.204,
+    "Train_BM": 0.163,
+    "Train_MK": 0.255,
+    "Gap_BA": 0.0083,
+    "Gap_MCC": 0.013,
+    "RT": 5.33,
+    "FS_Time": 0.07,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.27,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "MLPClassifier"
+    },
+    "Features": [
+      "Age",
+      "DB",
+      "Sgpt",
+      "A/G Ratio"
+    ],
+    "Top3": [
+      "DB",
+      "Sgpt",
+      "A/G Ratio"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "DB",
+        "Score": 0.8202
+      },
+      {
+        "Feature": "Sgpt",
+        "Score": 0.3103
+      },
+      {
+        "Feature": "A/G Ratio",
+        "Score": 0.2609
+      },
+      {
+        "Feature": "Age",
+        "Score": 0.1798
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      0,
+      3,
+      5,
+      9
+    ],
+    "n_classes": 2,
+    "n_features_selected": 4,
+    "n_features_total": 10,
+    "n_train": 405,
+    "n_val": 58,
+    "n_test": 116,
+    "ACC": 0.7155,
+    "BA": 0.573,
+    "MCC": 0.191,
+    "BM": 0.146,
+    "MK": 0.25
+  },
+  "Dermatology__MOGAHHO+TPOPT__seed1011": {
+    "Test_ACC": 0.9028,
+    "Test_BA": 0.8206,
+    "Test_MCC": 0.88,
+    "Test_BM": 0.641,
+    "Test_MK": 0.88,
+    "Train_ACC": 0.92,
+    "Train_BA": 0.8652,
+    "Train_MCC": 0.901,
+    "Train_BM": 0.73,
+    "Train_MK": 0.901,
+    "Gap_BA": 0.0445,
+    "Gap_MCC": 0.021,
+    "RT": 5.16,
+    "FS_Time": 0.06,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.1,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "MultinomialNB"
+    },
+    "Features": [
+      "koebner phenomenon",
+      "oral-mucosal involvement",
+      "knee elbow involvement",
+      "fibrosis of the papillary dermis",
+      "spongiosis"
+    ],
+    "Top3": [
+      "fibrosis of the papillary dermis",
+      "knee elbow involvement",
+      "spongiosis"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "fibrosis of the papillary dermis",
+        "Score": 0.9597
+      },
+      {
+        "Feature": "knee elbow involvement",
+        "Score": 0.6975
+      },
+      {
+        "Feature": "spongiosis",
+        "Score": 0.3083
+      },
+      {
+        "Feature": "koebner phenomenon",
+        "Score": 0.1068
+      },
+      {
+        "Feature": "oral-mucosal involvement",
+        "Score": 0.0192
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      4,
+      7,
+      8,
+      14,
+      27
+    ],
+    "n_classes": 6,
+    "n_features_selected": 5,
+    "n_features_total": 34,
+    "n_train": 250,
+    "n_val": 36,
+    "n_test": 72,
+    "ACC": 0.9028,
+    "BA": 0.8206,
+    "MCC": 0.88,
+    "BM": 0.641,
+    "MK": 0.88
+  },
+  "Breast Cancer__MOGAHHO+TPOPT__seed1011": {
+    "Test_ACC": 0.9635,
+    "Test_BA": 0.9623,
+    "Test_MCC": 0.92,
+    "Test_BM": 0.925,
+    "Test_MK": 0.916,
+    "Train_ACC": 0.9476,
+    "Train_BA": 0.9417,
+    "Train_MCC": 0.885,
+    "Train_BM": 0.883,
+    "Train_MK": 0.886,
+    "Gap_BA": -0.0206,
+    "Gap_MCC": -0.036,
+    "RT": 5.22,
+    "FS_Time": 0.08,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.14,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "LogisticRegression"
+    },
+    "Features": [
+      "Uniformity_of_cell_shape",
+      "Bland_chromatin"
+    ],
+    "Top3": [
+      "Uniformity_of_cell_shape",
+      "Bland_chromatin"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "Uniformity_of_cell_shape",
+        "Score": 1.0
+      },
+      {
+        "Feature": "Bland_chromatin",
+        "Score": 0.0
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      2,
+      6
+    ],
+    "n_classes": 2,
+    "n_features_selected": 2,
+    "n_features_total": 9,
+    "n_train": 477,
+    "n_val": 69,
+    "n_test": 137,
+    "ACC": 0.9635,
+    "BA": 0.9623,
+    "MCC": 0.92,
+    "BM": 0.925,
+    "MK": 0.916
+  },
+  "Cardiotocography__MOGAHHO+TPOPT__seed1011": {
+    "Test_ACC": 0.9883,
+    "Test_BA": 0.9679,
+    "Test_MCC": 0.968,
+    "Test_BM": 0.936,
+    "Test_MK": 0.968,
+    "Train_ACC": 0.9872,
+    "Train_BA": 0.972,
+    "Train_MCC": 0.965,
+    "Train_BM": 0.944,
+    "Train_MK": 0.965,
+    "Gap_BA": 0.0042,
+    "Gap_MCC": -0.003,
+    "RT": 5.24,
+    "FS_Time": 0.08,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.17,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "LGBMClassifier"
+    },
+    "Features": [
+      "LB",
+      "DP",
+      "ASTV",
+      "MSTV",
+      "ALTV",
+      "Width",
+      "Median",
+      "CLASS"
+    ],
+    "Top3": [
+      "CLASS",
+      "DP",
+      "ASTV"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "CLASS",
+        "Score": 1.0
+      },
+      {
+        "Feature": "DP",
+        "Score": 0.7268
+      },
+      {
+        "Feature": "ASTV",
+        "Score": 0.6961
+      },
+      {
+        "Feature": "ALTV",
+        "Score": 0.6108
+      },
+      {
+        "Feature": "Median",
+        "Score": 0.239
+      },
+      {
+        "Feature": "LB",
+        "Score": 0.1482
+      },
+      {
+        "Feature": "MSTV",
+        "Score": 0.0595
+      },
+      {
+        "Feature": "Width",
+        "Score": 0.0504
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      0,
+      6,
+      7,
+      8,
+      9,
+      11,
+      18,
+      21
+    ],
+    "n_classes": 3,
+    "n_features_selected": 8,
+    "n_features_total": 22,
+    "n_train": 1487,
+    "n_val": 213,
+    "n_test": 426,
+    "ACC": 0.9883,
+    "BA": 0.9679,
+    "MCC": 0.968,
+    "BM": 0.936,
+    "MK": 0.968
+  },
+  "Hepatitis__MOGAHHO+TPOPT__seed1011": {
+    "Test_ACC": 0,
+    "Test_BA": 0,
+    "Test_MCC": 0,
+    "Test_BM": -1,
+    "Test_MK": 0,
+    "Train_ACC": 0,
+    "Train_BA": 0,
+    "Train_MCC": 0,
+    "Train_BM": -1,
+    "Train_MK": 0,
+    "Gap_BA": 0,
+    "Gap_MCC": 0,
+    "RT": 0.01,
+    "FS_Time": 0.01,
+    "HPO_Time": 0.0,
+    "Train_Time": 0.0,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "Failed: Hyperparameter 'n_components' has illegal settings"
+    },
+    "Features": [
+      "Ascites"
+    ],
+    "Top3": [
+      "Ascites"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "Ascites",
+        "Score": 0.0
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      11
+    ],
+    "n_classes": 2,
+    "n_features_selected": 1,
+    "n_features_total": 19,
+    "n_train": 56,
+    "n_val": 8,
+    "n_test": 16,
+    "ACC": 0,
+    "BA": 0,
+    "MCC": 0,
+    "BM": -1,
+    "MK": 0
+  },
+  "Heart__MOGAHHO+TPOPT__seed1011": {
+    "Test_ACC": 0.75,
+    "Test_BA": 0.75,
+    "Test_MCC": 0.499,
+    "Test_BM": 0.5,
+    "Test_MK": 0.498,
+    "Train_ACC": 0.8309,
+    "Train_BA": 0.8318,
+    "Train_MCC": 0.662,
+    "Train_BM": 0.664,
+    "Train_MK": 0.66,
+    "Gap_BA": 0.0818,
+    "Gap_MCC": 0.163,
+    "RT": 4.22,
+    "FS_Time": 0.02,
+    "HPO_Time": 0.0,
+    "Train_Time": 4.19,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "BernoulliNB"
+    },
+    "Features": [
+      "age",
+      "sex",
+      "cp",
+      "chol",
+      "thal"
+    ],
+    "Top3": [
+      "thal",
+      "cp",
+      "sex"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "thal",
+        "Score": 0.857
+      },
+      {
+        "Feature": "cp",
+        "Score": 0.7412
+      },
+      {
+        "Feature": "sex",
+        "Score": 0.4408
+      },
+      {
+        "Feature": "age",
+        "Score": 0.3448
+      },
+      {
+        "Feature": "chol",
+        "Score": 0.1341
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      0,
+      1,
+      2,
+      4,
+      12
+    ],
+    "n_classes": 2,
+    "n_features_selected": 5,
+    "n_features_total": 13,
+    "n_train": 207,
+    "n_val": 30,
+    "n_test": 60,
+    "ACC": 0.75,
+    "BA": 0.75,
+    "MCC": 0.499,
+    "BM": 0.5,
+    "MK": 0.498
+  },
+  "Lymphography__MOGAHHO+TPOPT__seed1011": {
+    "Test_ACC": 0.7667,
+    "Test_BA": 0.8382,
+    "Test_MCC": 0.567,
+    "Test_BM": 0.676,
+    "Test_MK": 0.567,
+    "Train_ACC": 0.932,
+    "Train_BA": 0.9634,
+    "Train_MCC": 0.871,
+    "Train_BM": 0.927,
+    "Train_MK": 0.871,
+    "Gap_BA": 0.1251,
+    "Gap_MCC": 0.305,
+    "RT": 5.13,
+    "FS_Time": 0.02,
+    "HPO_Time": 0.0,
+    "Train_Time": 5.11,
+    "Params": {
+      "FS_Method": "MOGAHHO",
+      "Recommended": "LinearDiscriminantAnalysis"
+    },
+    "Features": [
+      "block of affere",
+      "extravasates",
+      "lym.nodes dimin",
+      "lym.nodes enlar",
+      "changes in node.1",
+      "changes in stru",
+      "special forms"
+    ],
+    "Top3": [
+      "lym.nodes dimin",
+      "changes in stru",
+      "block of affere"
+    ],
+    "Full_Topsis": [
+      {
+        "Feature": "lym.nodes dimin",
+        "Score": 0.9554
+      },
+      {
+        "Feature": "changes in stru",
+        "Score": 0.8728
+      },
+      {
+        "Feature": "block of affere",
+        "Score": 0.8636
+      },
+      {
+        "Feature": "lym.nodes enlar",
+        "Score": 0.5566
+      },
+      {
+        "Feature": "special forms",
+        "Score": 0.506
+      },
+      {
+        "Feature": "extravasates",
+        "Score": 0.2653
+      },
+      {
+        "Feature": "changes in node.1",
+        "Score": 0.0846
+      }
+    ],
+    "History": {},
+    "sel_idx": [
+      1,
+      5,
+      8,
+      9,
+      13,
+      14,
+      15
+    ],
+    "n_classes": 4,
+    "n_features_selected": 7,
+    "n_features_total": 18,
+    "n_train": 103,
+    "n_val": 15,
+    "n_test": 30,
+    "ACC": 0.7667,
+    "BA": 0.8382,
+    "MCC": 0.567,
+    "BM": 0.676,
+    "MK": 0.567
+  }
+}
