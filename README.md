@@ -1,85 +1,92 @@
-# An Interpretable Clinical Decision Support System Based on Hybrid WUTP-BFO Feature Selection and Ensemble RVFL
+# WUTP-BFO + EnsembleRVFL — reproducibility package
 
-Reference implementation and experiment artifacts for the manuscript. The repository
-contains the four notebooks used to produce every table and figure in the paper, the
-eight benchmark datasets (unmodified CSV files), the raw result files, and the
-generated plots and tables.
+Code, data and result files for the paper:
+
+> An Explainable Hybrid Feature Selection and Ensemble Learning Framework for
+> Medical Classification Using WUTP-BFO and RVFL
 
 ## Repository layout
 
 | Path | Contents |
-| --- | --- |
-| `notebook-proposed-models.ipynb` | Main experiment: BFO/WUTP/other metaheuristics with Ensemble RVFL across the eight datasets |
-| `notebook-baseline-tpopt.ipynb` | AutoML baseline comparison (TPOT) |
-| `notebook-shap-analysis.ipynb` | SHAP interpretability analysis and per-dataset feature rankings |
-| `analysis_notebook3.ipynb` | Statistical analysis (Friedman, Nemenyi, Wilcoxon), TOPSIS ranking, timing and reduction ratios |
-| `data/` | The eight CSV files exactly as used by the code |
-| `RESULTS/` | Raw JSON outputs of the notebooks |
-| `RESULTS/shap_plots_paper/` | SHAP figures and ranking CSVs reported in the paper |
-| `plots/` | Publication figures (`figures/`) and exported tables (`tables/`) |
-
-## Datasets
-
-All eight datasets are publicly available. Seven come from the UCI Machine Learning
-Repository; the 768-record Pima Indians Diabetes file is taken from a public mirror of
-the original data.
-
-| Dataset | File | Source |
-| --- | --- | --- |
-| Diabetic (Pima) | `data/diabetes.csv` | https://github.com/plotly/datasets/blob/master/diabetes.csv |
-| ILPD | `data/Indian Liver Patient Dataset (ILPD).csv` | https://archive.ics.uci.edu/dataset/225/ilpd+indian+liver+patient+dataset |
-| Dermatology | `data/Dermatology.csv` | https://archive.ics.uci.edu/dataset/33/dermatology |
-| Breast Cancer Wisconsin (Original) | `data/Breast_Cancer_Wisconsin.csv` | https://archive.ics.uci.edu/dataset/15/breast+cancer+wisconsin+original |
-| Cardiotocography | `data/cardiotocography.csv` | https://archive.ics.uci.edu/dataset/193/cardiotocography |
-| Hepatitis | `data/Hepatitis.csv` | https://archive.ics.uci.edu/dataset/46/hepatitis |
-| Heart (Cleveland) | `data/heart_disease-1.csv` | https://archive.ics.uci.edu/dataset/45/heart+disease |
-| Lymphography | `data/lymphography-1.csv` | https://archive.ics.uci.edu/dataset/63/lymphography |
-
-After listwise deletion of records containing missing values, the analysed sample sizes
-are 768, 579, 358, 683, 2126, 80, 297, and 148 for Diabetic, ILPD, Dermatology,
-Breast Cancer, Cardiotocography, Hepatitis, Heart, and Lymphography respectively.
-
-## Dataset summary
-
-| Dataset | Records | Predictors | Classes | Imbalance ratio |
-| --- | --- | --- | --- | --- |
-| Diabetic | 768 | 8 | 2 | 1.87 |
-| ILPD | 579 | 10 | 2 | 2.51 |
-| Dermatology | 358 | 34 | 6 | 5.55 |
-| Breast Cancer | 683 | 9 | 2 | 1.86 |
-| Cardiotocography | 2126 | 22 | 3 | 9.40 |
-| Hepatitis | 80 | 19 | 2 | 5.15 |
-| Heart | 297 | 13 | 2 | 1.17 |
-| Lymphography | 148 | 18 | 4 | 40.50 |
-
-The Breast Cancer data are the Wisconsin Original version (9 attributes, 699 raw
-records), not the Wisconsin Diagnostic version. For Cardiotocography, `NSP` is the
-class label and the remaining 22 columns (including `CLASS` and `Tendency`) are used as
-inputs.
+|---|---|
+| `rerun_local.py` | Driver script that runs the full experimental pipeline end to end. |
+| `rerun_shap.py` | Driver script for the SHAP interpretability layer (Table 11, Figure 11). |
+| `notebook-proposed-models.ipynb` | Core implementation: WUTP, the BFO wrapper, EnsembleRVFL, the classifiers, the metrics and the `run_one` driver. Imported by `rerun_local.py`. |
+| `notebook-baseline-tpopt.ipynb` | MOGAHHO + TPOT AutoML baseline. |
+| `notebook-shap-analysis.ipynb` | SHAP analysis notebook. |
+| `analysis_notebook3.ipynb` | Statistical analysis and plotting. |
+| `data/` | The eight public UCI datasets used in the study (CSV). |
+| `RESULTS_rerun/` | Output of `rerun_local.py`: `raw_results_local.json` (125 records) and `summary2.json` (aggregated means, Friedman and Wilcoxon tests). |
+| `RESULTS_rerun_shap/` | Output of `rerun_shap.py`: `shap_rho_summary.json` and the eight-panel figure. |
+| `RESULTS/` | Result dumps and the figure set in `shap_plots_paper/`. |
+| `plots/` | Manuscript figures (`figures/`) and per-table CSV exports (`tables/`), named after the number each item carries in the paper. Unnumbered material is in `figures/supplementary/` and `tables/s_*.csv`. |
+| `plots/MAPPING.md` | Maps every `Fig. N` and `Table N` in the manuscript to the file that backs it. |
 
 ## Environment
 
-```
+Python 3.11+ with the packages pinned in `requirements.txt`:
+
+```bash
 pip install -r requirements.txt
 ```
 
-The notebooks were developed with Python 3.10+ and were run on a single machine with
-`numpy`, `pandas`, `scikit-learn`, `shap` and `torch`. Set the notebook configuration
-cell so that `DATA_DIR` points to `data/` and `RESULTS_DIR` points to a writable
-directory.
+Reference versions: numpy 2.3.3, scikit-learn 1.7.2, scipy 1.16.2,
+shap 0.54.1, tpot 1.1.0, torch 2.12.0 (CPU).
 
-## Reproducing the results
+## Running the pipeline
 
-1. Run `notebook-proposed-models.ipynb` to regenerate `RESULTS/raw_results_proposed.json`.
-2. Run `notebook-baseline-tpopt.ipynb` to regenerate `RESULTS/raw_results_baseline.json`.
-3. Run `analysis_notebook3.ipynb` to build the statistical tables and figures in `plots/`.
-4. Run `notebook-shap-analysis.ipynb` to regenerate the SHAP plots and rankings.
+```bash
+python rerun_local.py
+python rerun_shap.py
+```
 
-Random seeds are fixed in the configuration cells of each notebook. Exact numerical
-agreement requires the same library versions and the same hardware backend, because the
-RVFL ensemble and the metaheuristics are stochastic.
+`rerun_local.py` writes `RESULTS_rerun/raw_results_local.json` next to itself and
+is resumable: records already present in the file are skipped. Selected runs:
 
-## Licence
+```bash
+python rerun_local.py --datasets Cardiotocography,Heart --seeds 42,123
+python rerun_local.py --no-tpot
+```
 
-Released under the MIT Licence; see `LICENSE`. The datasets retain their original
-licences and terms of use from their respective sources.
+Both scripts expect the notebooks and `data/` in the same directory, which is how
+this repository is laid out.
+
+Runtime is dominated by the TPOT baseline, at roughly five minutes per dataset
+per seed. The three metaheuristic variants complete in well under a minute per
+dataset per seed.
+
+## Experimental configuration
+
+The settings used in the reported experiments:
+
+- `maxiter = 15`, population size 20, elimination-dispersal interval `Red = 5`,
+  so elimination-dispersal fires at iterations 5, 10 and 15.
+- Five random seeds: 42, 123, 456, 789 and 1011.
+- `WUTP-BFO+EnsembleRVFL` is stored in the result files under the key
+  `BFO+WUTP+EnsembleRVFL`; `MOGAHHO+TPOT` is stored under `MOGAHHO+TPOPT`.
+  Table and figure columns use the paper labels.
+- Cardiotocography uses 21 features. The `CLASS` column in the raw file is a
+  duplicate of the target and is excluded from the design matrix.
+- SHAP: `KernelExplainer` with a 50-point background subsample drawn from the
+  training partition (`numpy.random.default_rng(42)`), up to 100 explained test
+  instances, `nsamples = 200`. Each Table 11 model is rebuilt from its saved
+  `sel_idx` and `Params`, retrained, and checked against the saved balanced
+  accuracy before explanations are computed.
+
+## Determinism
+
+All random seeds are fixed in code. Thread-level non-determinism in the linear
+algebra backend can shift the third decimal place, so a fresh run should
+reproduce the same ordering of methods and the same significance structure
+rather than bit-identical scores.
+
+## Data
+
+All eight datasets are public and redistributed here under their original UCI
+Machine Learning Repository terms (CC BY 4.0): Breast Cancer Wisconsin
+(Diagnostic), Cardiotocography, Dermatology, Pima Indians Diabetes, Heart
+Disease (Cleveland), Hepatitis, Indian Liver Patient Dataset and Lymphography.
+
+## License
+
+Code released under the MIT License. Datasets retain their original UCI terms.
