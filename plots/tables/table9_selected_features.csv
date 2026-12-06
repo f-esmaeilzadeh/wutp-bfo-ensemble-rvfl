@@ -1,0 +1,33 @@
+Dataset,Method,SelectedFeatures,MeanCount,UnionCount,StableCount
+Diabetic,BFO+EnsembleRVFL,"Age, Insulin, Pregnancies",3.6,8,3
+Diabetic,WUTP+EnsembleRVFL,"Age, Insulin, Pregnancies",2.6,6,3
+Diabetic,WUTP-BFO+EnsembleRVFL,"Age, Insulin, SkinThickness",3.4,8,3
+Diabetic,MOGAHHO+TPOT,"Glucose, Insulin, Pregnancies",3.6,8,3
+ILPD,BFO+EnsembleRVFL,"Age, DB, Gender, Sgpt, TP",5.8,10,5
+ILPD,WUTP+EnsembleRVFL,"Age, Alkphos, DB, TP",4.8,10,4
+ILPD,WUTP-BFO+EnsembleRVFL,"Age, Alkphos, DB, Gender, Sgot, Sgpt",5.4,9,6
+ILPD,MOGAHHO+TPOT,"A/G Ratio, Age, Alkphos, DB, Sgpt, TP",6.0,10,6
+Dermatology,BFO+EnsembleRVFL,"age, clubbing of the rete ridges, definite-borders, disappearance of the granular layer, exocytosis, family history, fibrosis of the papillary dermis, follicular horn plug, follicular papules, koebner phenomenon, melanin incontinence, munro microabcess, oral-mucosal involvement, pnl infiltrate, spongiosis, thinning of the suprapapillary epidermis",15.4,33,16
+Dermatology,WUTP+EnsembleRVFL,"age, disappearance of the granular layer, family history, follicular horn plug, koebner phenomenon, munro microabcess, oral-mucosal involvement, scalp involvement, spongiosis, thinning of the suprapapillary epidermis",12.0,31,10
+Dermatology,WUTP-BFO+EnsembleRVFL,"family history, fibrosis of the papillary dermis, follicular horn plug, follicular papules, oral-mucosal involvement, perifollicular parakeratosis, scaling, scalp involvement, thinning of the suprapapillary epidermis",12.8,32,9
+Dermatology,MOGAHHO+TPOT,"disappearance of the granular layer, eosinophils in the infiltrate, itching, knee elbow involvement, koebner phenomenon, spongiosis",10.8,30,6
+Breast Cancer,BFO+EnsembleRVFL,"Clump_thickness, Marginal_adhesion, Uniformity_of_cell_shape",2.8,7,3
+Breast Cancer,WUTP+EnsembleRVFL,"Marginal_adhesion, Normal_nucleoli, Uniformity_of_cell_shape",3.4,8,3
+Breast Cancer,WUTP-BFO+EnsembleRVFL,"Uniformity_of_cell_shape, Uniformity_of_cell_size",3.2,9,2
+Breast Cancer,MOGAHHO+TPOT,"Bland_chromatin, Uniformity_of_cell_shape",2.4,7,2
+Cardiotocography,BFO+EnsembleRVFL,"AC, CLASS, DL, FM, MLTV, MSTV, Max, Median, Nmax, UC, Variance, Width",10.6,19,12
+Cardiotocography,WUTP+EnsembleRVFL,"AC, ALTV, ASTV, CLASS, DL, DP, FM, MSTV, Mean, Nzeros, Variance",11.0,21,11
+Cardiotocography,WUTP-BFO+EnsembleRVFL,"AC, ALTV, ASTV, DL, FM, MSTV, Max, Mean, Min, Mode, UC, Variance",11.6,22,12
+Cardiotocography,MOGAHHO+TPOT,"AC, ALTV, ASTV, CLASS, DL, DP, MSTV",8.2,18,7
+Hepatitis,BFO+EnsembleRVFL,"Age, Antivirals, Bilirubin, Histology, Liver Big, Malaise, Sgot",7.8,19,7
+Hepatitis,WUTP+EnsembleRVFL,"Anorexia, Antivirals, Liver Big, Protime, Sgot",7.4,17,5
+Hepatitis,WUTP-BFO+EnsembleRVFL,"Anorexia, Ascites, Bilirubin, Liver Big, Sgot",7.4,18,5
+Hepatitis,MOGAHHO+TPOT,Ascites,1.6,4,1
+Heart,BFO+EnsembleRVFL,"chol, cp, slope",5.6,13,3
+Heart,WUTP+EnsembleRVFL,"chol, cp",4.4,12,2
+Heart,WUTP-BFO+EnsembleRVFL,"cp, fbs, oldpeak, slope, trestbps",5.4,13,5
+Heart,MOGAHHO+TPOT,"ca, cp, exang",4.0,10,3
+Lymphography,BFO+EnsembleRVFL,"bl. of lymph. c, block of affere, by pass, changes in lym, changes in node.1, exclusion of no, extravasates, regeneration of",7.6,15,8
+Lymphography,WUTP+EnsembleRVFL,"bl. of lymph. c, block of affere, by pass, changes in node.1",6.0,15,4
+Lymphography,WUTP-BFO+EnsembleRVFL,"bl. of lymph. c, block of affere, by pass, changes in lym, changes in node.1, regeneration of",7.6,16,6
+Lymphography,MOGAHHO+TPOT,changes in node.1,4.4,13,1

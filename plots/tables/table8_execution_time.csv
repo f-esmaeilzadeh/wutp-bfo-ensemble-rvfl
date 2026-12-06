@@ -1,0 +1,33 @@
+Dataset,Method,FS_Time,HPO_Time,Train_Time,RT
+Diabetic,BFO+EnsembleRVFL,0.01,0.56,0.0,0.574
+Diabetic,WUTP+EnsembleRVFL,0.01,0.16,0.0,0.172
+Diabetic,WUTP-BFO+EnsembleRVFL,0.01,0.124,0.0,0.13
+Diabetic,MOGAHHO+TPOT,0.066,0.0,5.142,5.204
+ILPD,BFO+EnsembleRVFL,0.01,0.5,0.0,0.512
+ILPD,WUTP+EnsembleRVFL,0.01,0.114,0.0,0.124
+ILPD,WUTP-BFO+EnsembleRVFL,0.01,0.094,0.0,0.102
+ILPD,MOGAHHO+TPOT,0.058,0.0,5.238,5.292
+Dermatology,BFO+EnsembleRVFL,0.01,0.4,0.0,0.412
+Dermatology,WUTP+EnsembleRVFL,0.01,0.114,0.0,0.124
+Dermatology,WUTP-BFO+EnsembleRVFL,0.01,0.094,0.0,0.104
+Dermatology,MOGAHHO+TPOT,0.048,0.0,4.882,4.928
+Breast Cancer,BFO+EnsembleRVFL,0.01,0.51,0.0,0.524
+Breast Cancer,WUTP+EnsembleRVFL,0.01,0.12,0.0,0.134
+Breast Cancer,WUTP-BFO+EnsembleRVFL,0.01,0.1,0.0,0.108
+Breast Cancer,MOGAHHO+TPOT,0.062,0.0,4.718,4.78
+Cardiotocography,BFO+EnsembleRVFL,0.03,1.0,0.0,1.032
+Cardiotocography,WUTP+EnsembleRVFL,0.028,0.336,0.0,0.366
+Cardiotocography,WUTP-BFO+EnsembleRVFL,0.02,0.25,0.002,0.272
+Cardiotocography,MOGAHHO+TPOT,0.144,0.0,5.248,5.392
+Hepatitis,BFO+EnsembleRVFL,0.01,0.324,0.0,0.33
+Hepatitis,WUTP+EnsembleRVFL,0.01,0.074,0.0,0.082
+Hepatitis,WUTP-BFO+EnsembleRVFL,0.0,0.066,0.0,0.072
+Hepatitis,MOGAHHO+TPOT,0.016,0.0,3.048,3.068
+Heart,BFO+EnsembleRVFL,0.01,0.4,0.0,0.41
+Heart,WUTP+EnsembleRVFL,0.01,0.1,0.0,0.11
+Heart,WUTP-BFO+EnsembleRVFL,0.01,0.08,0.0,0.088
+Heart,MOGAHHO+TPOT,0.036,0.0,4.454,4.494
+Lymphography,BFO+EnsembleRVFL,0.01,0.314,0.0,0.324
+Lymphography,WUTP+EnsembleRVFL,0.01,0.076,0.0,0.086
+Lymphography,WUTP-BFO+EnsembleRVFL,0.01,0.064,0.0,0.07
+Lymphography,MOGAHHO+TPOT,0.028,0.0,4.838,4.866

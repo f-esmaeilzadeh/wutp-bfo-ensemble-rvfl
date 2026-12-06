@@ -1,0 +1,33 @@
+Dataset,Method,OriginalFeatures,StableFeatures,MeanFeatures,ReductionPct_Stable,ReductionPct_Mean
+Diabetic,BFO+EnsembleRVFL,8,3,3.6,62.5,55.0
+Diabetic,WUTP+EnsembleRVFL,8,3,2.6,62.5,67.5
+Diabetic,WUTP-BFO+EnsembleRVFL,8,3,3.4,62.5,57.5
+Diabetic,MOGAHHO+TPOT,8,3,3.6,62.5,55.0
+ILPD,BFO+EnsembleRVFL,10,5,5.8,50.0,42.0
+ILPD,WUTP+EnsembleRVFL,10,4,4.8,60.0,52.0
+ILPD,WUTP-BFO+EnsembleRVFL,10,6,5.4,40.0,46.0
+ILPD,MOGAHHO+TPOT,10,6,6.0,40.0,40.0
+Dermatology,BFO+EnsembleRVFL,34,16,15.4,52.9,54.7
+Dermatology,WUTP+EnsembleRVFL,34,10,12.0,70.6,64.7
+Dermatology,WUTP-BFO+EnsembleRVFL,34,9,12.8,73.5,62.4
+Dermatology,MOGAHHO+TPOT,34,6,10.8,82.4,68.2
+Breast Cancer,BFO+EnsembleRVFL,9,3,2.8,66.7,68.9
+Breast Cancer,WUTP+EnsembleRVFL,9,3,3.4,66.7,62.2
+Breast Cancer,WUTP-BFO+EnsembleRVFL,9,2,3.2,77.8,64.4
+Breast Cancer,MOGAHHO+TPOT,9,2,2.4,77.8,73.3
+Cardiotocography,BFO+EnsembleRVFL,22,12,10.6,45.5,51.8
+Cardiotocography,WUTP+EnsembleRVFL,22,11,11.0,50.0,50.0
+Cardiotocography,WUTP-BFO+EnsembleRVFL,22,12,11.6,45.5,47.3
+Cardiotocography,MOGAHHO+TPOT,22,7,8.2,68.2,62.7
+Hepatitis,BFO+EnsembleRVFL,19,7,7.8,63.2,58.9
+Hepatitis,WUTP+EnsembleRVFL,19,5,7.4,73.7,61.1
+Hepatitis,WUTP-BFO+EnsembleRVFL,19,5,7.4,73.7,61.1
+Hepatitis,MOGAHHO+TPOT,19,1,1.6,94.7,91.6
+Heart,BFO+EnsembleRVFL,13,3,5.6,76.9,56.9
+Heart,WUTP+EnsembleRVFL,13,2,4.4,84.6,66.2
+Heart,WUTP-BFO+EnsembleRVFL,13,5,5.4,61.5,58.5
+Heart,MOGAHHO+TPOT,13,3,4.0,76.9,69.2
+Lymphography,BFO+EnsembleRVFL,18,8,7.6,55.6,57.8
+Lymphography,WUTP+EnsembleRVFL,18,4,6.0,77.8,66.7
+Lymphography,WUTP-BFO+EnsembleRVFL,18,6,7.6,66.7,57.8
+Lymphography,MOGAHHO+TPOT,18,1,4.4,94.4,75.6
