@@ -101,7 +101,8 @@ def build_namespace():
                       "DATA_DIR       = os.path.join(SCRIPTS_DIR, 'data')")
     cfg = cfg.replace("    RESULTS_DIR = os.path.join(SCRIPTS_DIR, 'results')",
                       "    RESULTS_DIR = r'%s'" % OUT_DIR)
-    cfg = cfg.replace("MH_ED_INTERVAL  = 20", "MH_ED_INTERVAL  = 5")
+    import re
+    cfg = re.sub(r"MH_ED_INTERVAL\s*=\s*\d+", "MH_ED_INTERVAL  = 5", cfg)
 
     util = cells[13]
     old = "    X_df = df.iloc[:, :-1].copy()\n    y_col = df.iloc[:, -1].copy()"
