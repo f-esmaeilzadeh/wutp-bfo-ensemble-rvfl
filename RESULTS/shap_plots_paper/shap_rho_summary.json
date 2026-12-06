@@ -1,0 +1,209 @@
+{
+  "n_datasets": 8,
+  "rho_mean": 0.39177996203518317,
+  "rho_median": 0.4642857142857144,
+  "rho_min": -0.0979020979020979,
+  "rho_max": 0.7999999999999999,
+  "rho_positive_datasets": 5,
+  "top3_overlap_mean": 1.875,
+  "top1_matches": 5,
+  "max_retrain_delta": 3.857677902618928e-05,
+  "per_dataset": {
+    "Diabetic": {
+      "method": "BFO+WUTP+EnsembleRVFL",
+      "seed": 42,
+      "n_features": 1,
+      "test_ba_retrained": 0.5522222222222222,
+      "test_ba_saved": 0.5522,
+      "retrain_delta": 2.222222222214576e-05,
+      "rho": NaN,
+      "n_compared": 1,
+      "top3_overlap": 1,
+      "top3_k": 1,
+      "top1_match": true,
+      "top_feature": "DiabetesPedigreeFunction",
+      "shap_top3": [
+        "DiabetesPedigreeFunction"
+      ],
+      "topsis_top3": [
+        "DiabetesPedigreeFunction"
+      ],
+      "runtime_s": 0.1
+    },
+    "ILPD": {
+      "method": "BFO+WUTP+EnsembleRVFL",
+      "seed": 42,
+      "n_features": 6,
+      "test_ba_retrained": 0.610806863818912,
+      "test_ba_saved": 0.6108,
+      "retrain_delta": 6.863818912017372e-06,
+      "rho": 0.3142857142857143,
+      "n_compared": 6,
+      "top3_overlap": 2,
+      "top3_k": 3,
+      "top1_match": false,
+      "top_feature": "Alkphos",
+      "shap_top3": [
+        "Alkphos",
+        "DB",
+        "A/G Ratio"
+      ],
+      "topsis_top3": [
+        "DB",
+        "TB",
+        "Alkphos"
+      ],
+      "runtime_s": 0.6
+    },
+    "Dermatology": {
+      "method": "WUTP+EnsembleRVFL",
+      "seed": 42,
+      "n_features": 12,
+      "test_ba_retrained": 0.882070707070707,
+      "test_ba_saved": 0.8821,
+      "retrain_delta": 2.929292929298999e-05,
+      "rho": -0.0979020979020979,
+      "n_compared": 12,
+      "top3_overlap": 1,
+      "top3_k": 3,
+      "top1_match": true,
+      "top_feature": "thinning of the suprapapillary epidermis",
+      "shap_top3": [
+        "thinning of the suprapapillary epidermis",
+        "spongiosis",
+        "vacuolisation and damage of the basal layer"
+      ],
+      "topsis_top3": [
+        "thinning of the suprapapillary epidermis",
+        "scalp involvement",
+        "munro microabcess"
+      ],
+      "runtime_s": 1.1
+    },
+    "Breast Cancer": {
+      "method": "BFO+WUTP+EnsembleRVFL",
+      "seed": 42,
+      "n_features": 3,
+      "test_ba_retrained": 0.9358614232209738,
+      "test_ba_saved": 0.9359,
+      "retrain_delta": 3.857677902618928e-05,
+      "rho": 0.5,
+      "n_compared": 3,
+      "top3_overlap": 3,
+      "top3_k": 3,
+      "top1_match": true,
+      "top_feature": "Uniformity_of_cell_shape",
+      "shap_top3": [
+        "Uniformity_of_cell_shape",
+        "Marginal_adhesion",
+        "Clump_thickness"
+      ],
+      "topsis_top3": [
+        "Uniformity_of_cell_shape",
+        "Clump_thickness",
+        "Marginal_adhesion"
+      ],
+      "runtime_s": 0.4
+    },
+    "Cardiotocography": {
+      "method": "BFO+WUTP+EnsembleRVFL",
+      "seed": 42,
+      "n_features": 9,
+      "test_ba_retrained": 0.7922950883436896,
+      "test_ba_saved": 0.7923,
+      "retrain_delta": 4.911656310446766e-06,
+      "rho": -0.016666666666666666,
+      "n_compared": 9,
+      "top3_overlap": 1,
+      "top3_k": 3,
+      "top1_match": false,
+      "top_feature": "AC",
+      "shap_top3": [
+        "AC",
+        "Min",
+        "Width"
+      ],
+      "topsis_top3": [
+        "ASTV",
+        "ALTV",
+        "AC"
+      ],
+      "runtime_s": 0.9
+    },
+    "Hepatitis": {
+      "method": "BFO+EnsembleRVFL",
+      "seed": 42,
+      "n_features": 7,
+      "test_ba_retrained": 0.7948717948717949,
+      "test_ba_saved": 0.7949,
+      "retrain_delta": 2.820512820511656e-05,
+      "rho": 0.4642857142857144,
+      "n_compared": 7,
+      "top3_overlap": 2,
+      "top3_k": 3,
+      "top1_match": false,
+      "top_feature": "Anorexia",
+      "shap_top3": [
+        "Anorexia",
+        "Protime",
+        "Sex"
+      ],
+      "topsis_top3": [
+        "Protime",
+        "Bilirubin",
+        "Sex"
+      ],
+      "runtime_s": 0.1
+    },
+    "Heart": {
+      "method": "BFO+WUTP+EnsembleRVFL",
+      "seed": 42,
+      "n_features": 5,
+      "test_ba_retrained": 0.7477678571428572,
+      "test_ba_saved": 0.7478,
+      "retrain_delta": 3.214285714281395e-05,
+      "rho": 0.7999999999999999,
+      "n_compared": 5,
+      "top3_overlap": 3,
+      "top3_k": 3,
+      "top1_match": true,
+      "top_feature": "oldpeak",
+      "shap_top3": [
+        "oldpeak",
+        "sex",
+        "slope"
+      ],
+      "topsis_top3": [
+        "oldpeak",
+        "slope",
+        "sex"
+      ],
+      "runtime_s": 0.3
+    },
+    "Lymphography": {
+      "method": "WUTP+EnsembleRVFL",
+      "seed": 42,
+      "n_features": 8,
+      "test_ba_retrained": 0.8741830065359477,
+      "test_ba_saved": 0.8742,
+      "retrain_delta": 1.6993464052261764e-05,
+      "rho": 0.7784570702436183,
+      "n_compared": 8,
+      "top3_overlap": 2,
+      "top3_k": 3,
+      "top1_match": true,
+      "top_feature": "exclusion of no",
+      "shap_top3": [
+        "exclusion of no",
+        "changes in lym",
+        "early uptake in"
+      ],
+      "topsis_top3": [
+        "exclusion of no",
+        "regeneration of",
+        "early uptake in"
+      ],
+      "runtime_s": 0.4
+    }
+  }
+}
