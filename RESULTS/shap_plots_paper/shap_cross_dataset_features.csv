@@ -1,0 +1,31 @@
+Feature,Appearances_in_Top5,Pct_Datasets
+BMI,1,12.5
+DiabetesPedigreeFunction,1,12.5
+SkinThickness,1,12.5
+Alkphos,1,12.5
+Sgpt,1,12.5
+DB,1,12.5
+Age,1,12.5
+Gender,1,12.5
+thinning of the suprapapillary epidermis,1,12.5
+vacuolisation and damage of the basal layer,1,12.5
+fibrosis of the papillary dermis,1,12.5
+melanin incontinence,1,12.5
+spongiosis,1,12.5
+Uniformity_of_cell_shape,1,12.5
+Normal_nucleoli,1,12.5
+Marginal_adhesion,1,12.5
+AC,1,12.5
+Width,1,12.5
+ASTV,1,12.5
+Mean,1,12.5
+Min,1,12.5
+Protime,1,12.5
+Anorexia,1,12.5
+Bilirubin,1,12.5
+Sex,1,12.5
+Liver Big,1,12.5
+cp,1,12.5
+sex,1,12.5
+oldpeak,1,12.5
+slope,1,12.5
